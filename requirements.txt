@@ -1,11 +1,12 @@
-torch
-torchvision
-timm
+torch>=2.0
+torchvision>=0.15
+timm>=0.9
 numpy
 pandas
 scikit-learn
+opencv-python
+pillow
 matplotlib
 seaborn
-pillow
 tqdm
 jupyter

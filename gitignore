@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.pt
+*.pth
+*.ckpt
+OCTDL*/
+data/
+octdl_preprocessed_aspect_224/
+*_manifest.csv
+.env
+.DS_Store
